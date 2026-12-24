@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d3m35hwam5lvh"]
 
-[ext_resource type="Script" uid="uid://bhq6qtkihhmth" path="res://practice_player.gd" id="1_7wt11"]
+[ext_resource type="Script" uid="uid://bhq6qtkihhmth" path="res://Scripts/practice_player.gd" id="1_7wt11"]
 [ext_resource type="Texture2D" uid="uid://cwqnempsfgr3s" path="res://Assets/craftpix-net-622999-free-pixel-art-tiny-hero-sprites/1 Pink_Monster/Pink_Monster_Idle_4.png" id="1_my451"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7wt11"]
@@ -35,7 +35,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_psbim")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"idle",
 "speed": 5.0
 }]
 
@@ -45,9 +45,12 @@ animations = [{
 script = ExtResource("1_7wt11")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1924322511]
+position = Vector2(3, -7)
 sprite_frames = SubResource("SpriteFrames_p62ca")
-frame_progress = 0.1616887
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.22870666
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=631022445]
-position = Vector2(0, 6)
+position = Vector2(2, -2)
 shape = SubResource("CircleShape2D_so372")

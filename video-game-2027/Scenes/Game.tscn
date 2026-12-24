@@ -2,9 +2,19 @@
 
 [ext_resource type="PackedScene" uid="uid://d3m35hwam5lvh" path="res://Scenes/practice_player.tscn" id="1_ebmjs"]
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_so372"]
+distance = -22.0
+
 [node name="Game" type="Node2D" unique_id=1683201788]
 
 [node name="Practice-Player" parent="." unique_id=1817625656 instance=ExtResource("1_ebmjs")]
 
-[node name="Camera2D" type="Camera2D" parent="Practice-Player" unique_id=1196736609]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1026312214]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=111328187]
+position = Vector2(0, 5)
+shape = SubResource("WorldBoundaryShape2D_so372")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=261315848]
+position = Vector2(0, -9)
 zoom = Vector2(4, 4)
