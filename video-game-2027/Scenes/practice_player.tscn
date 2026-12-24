@@ -2,6 +2,44 @@
 
 [ext_resource type="Script" uid="uid://bhq6qtkihhmth" path="res://Scripts/practice_player.gd" id="1_7wt11"]
 [ext_resource type="Texture2D" uid="uid://cwqnempsfgr3s" path="res://Assets/craftpix-net-622999-free-pixel-art-tiny-hero-sprites/1 Pink_Monster/Pink_Monster_Idle_4.png" id="1_my451"]
+[ext_resource type="Texture2D" uid="uid://jamx5nraroja" path="res://Assets/craftpix-net-622999-free-pixel-art-tiny-hero-sprites/1 Pink_Monster/Pink_Monster_Jump_8.png" id="2_h86uj"]
+[ext_resource type="Texture2D" uid="uid://chtjaj0af5yh" path="res://Assets/craftpix-net-622999-free-pixel-art-tiny-hero-sprites/1 Pink_Monster/Pink_Monster_Run_6.png" id="3_psbim"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6lpi8"]
+atlas = ExtResource("2_h86uj")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_78v1m"]
+atlas = ExtResource("2_h86uj")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76ey"]
+atlas = ExtResource("2_h86uj")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_otjxs"]
+atlas = ExtResource("3_psbim")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wi475"]
+atlas = ExtResource("3_psbim")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtvlv"]
+atlas = ExtResource("3_psbim")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ix77q"]
+atlas = ExtResource("3_psbim")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iwjcp"]
+atlas = ExtResource("3_psbim")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3n3o"]
+atlas = ExtResource("3_psbim")
+region = Rect2(160, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7wt11"]
 atlas = ExtResource("1_my451")
@@ -21,6 +59,43 @@ region = Rect2(96, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_p62ca"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6lpi8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_78v1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i76ey")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_otjxs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wi475")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtvlv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ix77q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iwjcp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3n3o")
+}],
+"loop": 1,
+"name": &"Run",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_7wt11")
@@ -47,9 +122,10 @@ script = ExtResource("1_7wt11")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1924322511]
 position = Vector2(3, -7)
 sprite_frames = SubResource("SpriteFrames_p62ca")
-animation = &"idle"
+animation = &"Jump"
 autoplay = "idle"
-frame_progress = 0.22870666
+frame = 1
+frame_progress = 0.46216875
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=631022445]
 position = Vector2(2, -2)
