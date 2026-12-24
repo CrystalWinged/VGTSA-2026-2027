@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://d3m35hwam5lvh"]
+
+[ext_resource type="Script" uid="uid://bhq6qtkihhmth" path="res://practice_player.gd" id="1_7wt11"]
+[ext_resource type="Texture2D" uid="uid://cwqnempsfgr3s" path="res://Assets/craftpix-net-622999-free-pixel-art-tiny-hero-sprites/1 Pink_Monster/Pink_Monster_Idle_4.png" id="1_my451"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wt11"]
+atlas = ExtResource("1_my451")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xh6td"]
+atlas = ExtResource("1_my451")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h86uj"]
+atlas = ExtResource("1_my451")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psbim"]
+atlas = ExtResource("1_my451")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p62ca"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wt11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xh6td")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h86uj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psbim")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_so372"]
+
+[node name="Practice-Player" type="CharacterBody2D" unique_id=1817625656]
+script = ExtResource("1_7wt11")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1924322511]
+sprite_frames = SubResource("SpriteFrames_p62ca")
+frame_progress = 0.1616887
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=631022445]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_so372")

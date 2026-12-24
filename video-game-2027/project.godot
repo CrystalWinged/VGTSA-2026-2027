@@ -22,3 +22,7 @@ config/icon="res://icon.svg"
 [dotnet]
 
 project/assembly_name="videoGame2027"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
