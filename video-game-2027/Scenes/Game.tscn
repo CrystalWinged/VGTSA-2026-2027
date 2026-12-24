@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://cxlsad0a0f45d"]
 
+[ext_resource type="PackedScene" uid="uid://b3a8i40ktvfqp" path="res://Scenes/player_prac.tscn" id="1_iukft"]
+
 [node name="Game" type="Node2D" unique_id=153709610]
+
+[node name="PlayerPrac" parent="." unique_id=279666955 instance=ExtResource("1_iukft")]
+
+[node name="Camera2D" type="Camera2D" parent="PlayerPrac" unique_id=1306000205]
+zoom = Vector2(4, 4)
