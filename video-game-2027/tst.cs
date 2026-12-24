@@ -1,6 +1,8 @@
 using Godot;
 using System;
 //Hiii
+//hola mis personas
+
 public partial class tst : Node
 {
 	// Called when the node enters the scene tree for the first time.
