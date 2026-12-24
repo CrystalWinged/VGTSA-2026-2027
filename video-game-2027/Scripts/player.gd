@@ -1,52 +1,25 @@
 extends CharacterBody2D
 
-const SPEED = 100.0
 
-@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
-
-var can_move = false
-
-func _physics_process(delta):
+const SPEED = 300.0
+const JUMP_VELOCITY = -400.0
 
 
-	var direction = Vector2(
-		Input.get_axis("move_left", "move_right"),
-		Input.get_axis("move_up", "move_down")
-		
-		)
-		
-	if abs(direction.x)<0.1:
-		direction.x=0
-	if abs(direction.y) < 0.1:
-		direction.y=0
-		
-	# Norm.
-	if direction.length()!= 0:
-		direction = direction.normalized()
+func _physics_process(delta: float) -> void:
+	# Add the gravity.
+	if not is_on_floor():
+		velocity += get_gravity() * delta
 
-		
-	# Movement
-	velocity = direction * SPEED
-	move_and_slide()
-		
-	# Animations
-	if direction.length() == 0:
-		animated_sprite.play("Idle")
+	# Handle jump.
+	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+
+	# Get the input direction and handle the movement/deceleration.
+	# As good practice, you should replace UI actions with custom gameplay actions.
+	var direction := Input.get_axis("ui_left", "ui_right")
+	if direction:
+		velocity.x = direction * SPEED
 	else:
-		animated_sprite.play("Run")
-		
+		velocity.x = move_toward(velocity.x, 0, SPEED)
 
-	# Flip sprite
-	if direction.x > 0:
-		animated_sprite.flip_h = false
-	elif direction.x < 0:
-		animated_sprite.flip_h = true
-		
-func pause_movement():
-	if not can_move:
-		velocity = Vector2.ZERO
-		move_and_slide()
-		return
-		
-func resume_movement():
-	can_move = true
+	move_and_slide()
