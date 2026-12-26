@@ -227,6 +227,7 @@ font_name = "Yoster Island"
 style_name = "Regular"
 subpixel_positioning = 0
 msdf_pixel_range = 8
+msdf_size = 128
 hinting = 0
 cache/0/variation_coordinates = {}
 cache/0/face_index = 0
@@ -1492,17 +1493,15 @@ position = Vector2(0, -9)
 zoom = Vector2(4, 4)
 
 [node name="Pause Menu" parent="Practice-Player" unique_id=859810888 instance=ExtResource("6_1l0tm")]
-visible = false
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
-offset_left = -69.0
-offset_top = -79.0
-offset_right = 0.0
-offset_bottom = -9.0
+offset_left = -39.0
+offset_top = -46.0
+offset_right = 30.0
+offset_bottom = 24.0
 grow_horizontal = 1
 grow_vertical = 1
-scale = Vector2(2, 2)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1026312214]
 
