@@ -31,10 +31,10 @@ public partial class Dialogue : Node
 	public void showDialogue(string speaker, string text) //Brings up a certain dialogue line
 	{
 		var box = GetNode<CanvasItem>("Textbox");
-        box.Visible = true;
+		box.Visible = true;
 		_person.Text = speaker;
 		_ShowDialogueText(text);
-    }
+	}
 
 	private async void _ShowDialogueText(string text)
 	{
@@ -46,8 +46,8 @@ public partial class Dialogue : Node
 			if(c != ',' && c != '!' && c != '.' && c!= '?')
 				await ToSignal(GetTree().CreateTimer(0.02f), Timer.SignalName.Timeout);
 			else
-                await ToSignal(GetTree().CreateTimer(0.1f), Timer.SignalName.Timeout);
-        }
+				await ToSignal(GetTree().CreateTimer(0.1f), Timer.SignalName.Timeout);
+		}
 		typing = false;
 	}
 }

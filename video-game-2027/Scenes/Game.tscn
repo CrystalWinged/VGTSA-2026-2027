@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://bvjikmm7jbj8y" path="res://Scripts/game.gd" id="1_i6g32"]
 [ext_resource type="FontFile" uid="uid://l7pp507djh7g" path="res://Assets/yoster.ttf" id="2_j5yw3"]
 [ext_resource type="Script" uid="uid://cc2xe3g6kkmxu" path="res://Scripts/Dialogue.cs" id="2_kldst"]
-
 [ext_resource type="Texture2D" uid="uid://dxcfdres5ufvu" path="res://Assets/Tilemap/tilemap.png" id="4_3dryh"]
 [ext_resource type="PackedScene" uid="uid://dieot30we4oxf" path="res://Scenes/pause_menu.tscn" id="6_1l0tm"]
 
@@ -146,7 +145,6 @@ margins = Vector2i(5, 1)
 
 [sub_resource type="TileSet" id="TileSet_so372"]
 sources/0 = SubResource("TileSetAtlasSource_wowpa")
-
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_so372"]
 distance = -22.0
@@ -1500,6 +1498,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 offset_left = -69.0
 offset_top = -79.0
+offset_right = 0.0
 offset_bottom = -9.0
 grow_horizontal = 1
 grow_vertical = 1
