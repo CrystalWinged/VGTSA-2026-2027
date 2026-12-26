@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dieot30we4oxf"]
 
+[ext_resource type="Script" uid="uid://biht6k7r421pv" path="res://Scripts/resume.gd" id="1_emv3i"]
+
 [node name="Pause Menu" type="Control" unique_id=859810888]
 layout_mode = 3
 anchors_preset = 15
@@ -23,7 +25,11 @@ layout_mode = 2
 [node name="Resume" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1675472435]
 layout_mode = 2
 text = "Resume"
+script = ExtResource("1_emv3i")
 
 [node name="Quit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1807165680]
 layout_mode = 2
 text = "Quit"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Resume" to="MarginContainer/VBoxContainer/Resume" method="_on_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Quit" to="MarginContainer/VBoxContainer/Resume" method="_on_quit_pressed"]
