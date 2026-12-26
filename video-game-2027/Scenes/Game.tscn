@@ -1327,7 +1327,7 @@ cache/0/35/0/glyphs/13/uv_rect = Rect2(450, 1, 9, 8)
 cache/0/35/0/glyphs/13/texture_idx = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b2bpf"]
-texture = ExtResource("4_kldst")
+texture = ExtResource("4_3dryh")
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
