@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://l7pp507djh7g" path="res://Assets/yoster.ttf" id="2_j5yw3"]
 [ext_resource type="Script" uid="uid://cc2xe3g6kkmxu" path="res://Scripts/Dialogue.cs" id="2_kldst"]
 [ext_resource type="Texture2D" uid="uid://dxcfdres5ufvu" path="res://Assets/Tilemap/tilemap.png" id="4_3dryh"]
+[ext_resource type="Texture2D" uid="uid://dqnjkn171qkxx" path="res://Assets/Tiles/tile_0038.png" id="4_fgofq"]
 [ext_resource type="PackedScene" uid="uid://dieot30we4oxf" path="res://Scenes/pause_menu.tscn" id="6_1l0tm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
@@ -1492,7 +1493,15 @@ position = Vector2(-1, -1)
 position = Vector2(0, -9)
 zoom = Vector2(4, 4)
 
+[node name="menuBut" type="Button" parent="Practice-Player/Camera2D" unique_id=1907249522]
+offset_left = -145.0
+offset_top = -84.0
+offset_right = -121.0
+offset_bottom = -60.0
+icon = ExtResource("4_fgofq")
+
 [node name="Pause Menu" parent="Practice-Player" unique_id=859810888 instance=ExtResource("6_1l0tm")]
+visible = false
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
@@ -1565,3 +1574,5 @@ from Doofusville, New Mexico.
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=805538462]
 tile_map_data = PackedByteArray("AAD7/wEAAAAGAAAAAAD8/wEAAAAGAAAAAAD9/wEAAAAGAAAAAAD+/wEAAAAGAAAAAAD//wEAAAAGAAAAAAAAAAEAAAAGAAAAAAABAAEAAAAGAAAAAAACAAEAAAAGAAAAAAADAAEAAAAGAAAAAAD8/wIAAAAGAAEAAAD9/wIAAAAGAAEAAAD+/wIAAAAGAAEAAAD//wIAAAAGAAEAAAAAAAIAAAAGAAEAAAABAAIAAAAGAAEAAAACAAIAAAAGAAEAAAD+/wMAAAAGAAEAAAD//wMAAAAGAAEAAAAAAAMAAAAGAAEAAAABAAMAAAAGAAEAAAAAAAQAAAAGAAEAAAD//wQAAAAGAAEAAAA=")
 tile_set = SubResource("TileSet_a548d")
+
+[connection signal="pressed" from="Practice-Player/Camera2D/menuBut" to="." method="_on_menu_but_pressed"]
