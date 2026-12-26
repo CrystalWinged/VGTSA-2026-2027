@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://cxlsad0a0f45d"]
+[gd_scene format=4 uid="uid://beq3kxd568bah"]
 
 [ext_resource type="PackedScene" uid="uid://d3m35hwam5lvh" path="res://Scenes/practice_player.tscn" id="1_ebmjs"]
 [ext_resource type="FontFile" uid="uid://l7pp507djh7g" path="res://Assets/yoster.ttf" id="2_j5yw3"]
@@ -1186,15 +1186,15 @@ cache/0/35/0/glyphs/13/texture_idx = 0
 
 [node name="Practice-Player" parent="." unique_id=1817625656 instance=ExtResource("1_ebmjs")]
 
+[node name="Camera2D" type="Camera2D" parent="Practice-Player" unique_id=261315848]
+position = Vector2(0, -9)
+zoom = Vector2(4, 4)
+
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1026312214]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=111328187]
 position = Vector2(0, 5)
 shape = SubResource("WorldBoundaryShape2D_so372")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=261315848]
-position = Vector2(0, -9)
-zoom = Vector2(4, 4)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1335489947 node_paths=PackedStringArray("_person", "_dialog")]
 script = ExtResource("2_kldst")
